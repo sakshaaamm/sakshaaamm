@@ -32,7 +32,8 @@
   <a href="https://github.com/sakshaaamm/saksham-portfolio"><img src="./assets/repos/saksham-portfolio.svg" width="49%" alt="saksham-portfolio" /></a>
   <a href="https://github.com/sakshaaamm/SnapFree"><img src="./assets/repos/SnapFree.svg" width="49%" alt="SnapFree" /></a>
   <a href="https://github.com/WizardCarp85/Card-Fraud-Triage-ML-DL"><img src="./assets/repos/Card-Fraud-Triage-ML-DL.svg" width="49%" alt="WizardCarp85/Card-Fraud-Triage-ML-DL" /></a>
-  <a href="https://github.com/karna7777/ml_model"><img src="./assets/repos/ml_model.svg" width="49%" alt="karna7777/ml_model" /></a>
+  <a href="https://github.com/sakshaaamm/SectionB_G-17_ChocolateSalesDataset"><img src="./assets/repos/SectionB_G-17_ChocolateSalesDataset.svg" width="49%" alt="SectionB_G-17_ChocolateSalesDataset" /></a>
+  <a href="https://github.com/sakshaaamm/SectionB_Group1_CafeAnalysis"><img src="./assets/repos/SectionB_Group1_CafeAnalysis.svg" width="49%" alt="SectionB_Group1_CafeAnalysis" /></a>
   <a href="https://github.com/sakshaaamm/FireForm"><img src="./assets/repos/FireForm.svg" width="49%" alt="FireForm" /></a>
 </p>
 
