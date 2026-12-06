@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/about.svg" width="100%" alt="saksham.ai chat. Who is Saksham? An AI engineer who enjoys taking models from notebook to product. What is he working on? Shipping side projects and sending pull requests to open source." />
+  <img src="./assets/about.svg" width="100%" alt="saksham.ai chat. Who is Saksham? An AI engineer who enjoys taking models from notebook to product. What is he working on? Shipping side projects and contributing to open source, one pull request at a time." />
 </p>
 
 <p align="center">
